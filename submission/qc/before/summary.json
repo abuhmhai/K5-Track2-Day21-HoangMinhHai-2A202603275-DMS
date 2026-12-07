@@ -1,0 +1,118 @@
+{
+  "note": "Automatic flags are review requests, not confirmed label errors. Confirmed errors require reviewer decisions.",
+  "meta": {
+    "rules": [
+      "ADAPTER_WARNING",
+      "BAD_FRAME_MAP",
+      "BAD_GROUP",
+      "DELETED_FRAME",
+      "DUPLICATE_POINT_ID",
+      "EVENT_DURATION",
+      "EVENT_OVERLAP",
+      "EVENT_RANGE",
+      "EVENT_STATE_CONFLICT",
+      "EVENT_UNKNOWN",
+      "EXPORT_CONFLICT",
+      "EXPORT_COVERAGE",
+      "EYE_AGGREGATE_MISMATCH",
+      "INVALID_COORD",
+      "MISSING_DRIVER",
+      "MISSING_FIELD",
+      "MISSING_POINT_ID",
+      "MULTIPLE_DRIVER",
+      "NO_PERMISSION",
+      "OUTSIDE_REASON",
+      "OUT_OF_FRAME_VISIBLE",
+      "REVIEW_FLAG",
+      "SCHEMA_ENUM",
+      "UNKNOWN_NO_REASON",
+      "VISIBILITY_MIN"
+    ],
+    "guideline_version": "dms-lab-v1.1",
+    "annotation_version": "496b091f3b92,7236ef2a33b3,7c1f23e97e53,aa5f22cb1506,ac3a354471b2,ed159d7c2c72",
+    "by_modality": {
+      "simulated_gray": 4,
+      "synthetic_rgb": 8,
+      "n/a": 2
+    },
+    "by_scenario": {
+      "distraction": 4,
+      "fatigue": 6,
+      "occlusion": 2,
+      "n/a": 2
+    },
+    "by_annotator": "n/a (set annotator_id in assignments.csv)"
+  },
+  "units_checked": {
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1429,
+    "state_frames_unknown_any": 6,
+    "events": 9,
+    "events_confirmed": 2,
+    "events_pending": 2,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
+  },
+  "flags_total": 14,
+  "by_severity": {
+    "blocker": 0,
+    "error": 10,
+    "review": 4
+  },
+  "by_rule": {
+    "BAD_GROUP": 2,
+    "EVENT_DURATION": 7,
+    "EVENT_STATE_CONFLICT": 1,
+    "EYE_AGGREGATE_MISMATCH": 1,
+    "MISSING_DRIVER": 1,
+    "UNKNOWN_NO_REASON": 1,
+    "VISIBILITY_MIN": 1
+  },
+  "by_rule_severity": {
+    "BAD_GROUP": {
+      "error": 2
+    },
+    "EVENT_DURATION": {
+      "error": 5,
+      "review": 2
+    },
+    "EVENT_STATE_CONFLICT": {
+      "error": 1
+    },
+    "EYE_AGGREGATE_MISMATCH": {
+      "error": 1
+    },
+    "MISSING_DRIVER": {
+      "error": 1
+    },
+    "UNKNOWN_NO_REASON": {
+      "review": 1
+    },
+    "VISIBILITY_MIN": {
+      "review": 1
+    }
+  },
+  "by_clip": {
+    "g03-c1": 6,
+    "g03-c1r": 1,
+    "g03-c2": 4,
+    "g03-c2r": 1,
+    "g03-c3": 2
+  },
+  "by_modality": {
+    "simulated_gray": 4,
+    "synthetic_rgb": 8,
+    "n/a": 2
+  },
+  "by_scenario": {
+    "distraction": 4,
+    "fatigue": 6,
+    "occlusion": 2,
+    "n/a": 2
+  },
+  "confirmed_errors": 0,
+  "blockers": 0,
+  "accuracy": "not_evaluated"
+}

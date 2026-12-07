@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g03-c1,c1,pass,,"check after: enum hợp lệ, 0 error",Hải,2026-12-08,1cd8a9d3deb2
+A,A2,g03-c1,17,pass,,"frame 17 half, 18-33 closed; eye khớp hai mắt",Hải,2026-12-08,1cd8a9d3deb2
+A,A3,g03-c1,c1,pass,,clip không có kính hoặc khẩu trang,Hải,2026-12-08,1cd8a9d3deb2
+A,A4,g03-c1,c1,pass,,"RGB tổng hợp, không ghi NIR",Hải,2026-12-08,1cd8a9d3deb2
+A,A5,g03-c1,188-193,pass,,unknown + asymmetric; 466-479 partial_event,Hải,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c1,c1,pass,,box và 7 cụm cùng group,Hải,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c1,191,pass,,"3 điểm matphai lệch Tuấn >5px, giữ vị trí Trang",Hải,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c1,c1,pass,,"role=driver, drv-g03",Hải,2026-12-08,1cd8a9d3deb2
+B,B1,g03-c1,c1,pass,,mọi event nằm trong 0-479,Hải,2026-12-08,1cd8a9d3deb2
+B,B2,g03-c1,18-33,pass,,16 frame thì true; 71-85 (15) và yawn 29 frame thì false,Hải,2026-12-08,1cd8a9d3deb2
+B,B3,g03-c1,18-33,pass,,"so với Tuấn start_err=2, end_err=0, trong dung sai 3",Hải,2026-12-08,1cd8a9d3deb2
+B,B4,g03-c1,c1,pass,,4 event thừa của Tuấn là đoạn ngắn hơn ngưỡng,Hải,2026-12-08,1cd8a9d3deb2
+B,B5,g03-c1,c1-r2,pass,,"bản Tuấn giữ ở exports/overlap, không ghi đè after",Hải,2026-12-08,1cd8a9d3deb2
+B,B6,g03-c1,466-479,pass,,pending loại khỏi compare; unknown có asymmetric,Hải,2026-12-08,1cd8a9d3deb2
+B,B7,g03-c1,c1,pass,,"guideline dms-lab-v1.1, ZIP after đã check",Hải,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c1r,c1r,pass,,"50 điểm, group 5",Hải,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c1r,c1r,pass,,không lệch status,Hải,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c1r,c1r,pass,,role passenger đã đổi thành driver,Hải,2026-12-08,1cd8a9d3deb2
+A,A1,g03-c2,c2,pass,,"check after: enum hợp lệ, 0 error",Ngân,2026-12-08,1cd8a9d3deb2
+A,A2,g03-c2,350-358,pass,,"hai mắt open, eye đã sửa thành open",Ngân,2026-12-08,1cd8a9d3deb2
+A,A3,g03-c2,c2,pass,,clip không có kính hoặc khẩu trang,Ngân,2026-12-08,1cd8a9d3deb2
+A,A4,g03-c2,c2,pass,,"RGB tổng hợp, không ghi NIR",Ngân,2026-12-08,1cd8a9d3deb2
+A,A5,g03-c2,c2,pass,,không còn unknown thiếu lý do,Ngân,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c2,f00261,pass,,group_id=1 cho box và 7 cụm,Ngân,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c2,c2,pass,,không có cờ vị trí,Ngân,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c2,c2,pass,,role=driver,Ngân,2026-12-08,1cd8a9d3deb2
+B,B1,g03-c2,c2,pass,,không còn event ngoài bằng chứng,Ngân,2026-12-08,1cd8a9d3deb2
+B,B2,g03-c2,10-29,pass,,"phone 20 frame, event=false",Ngân,2026-12-08,1cd8a9d3deb2
+B,B3,g03-c2,c2,pass,,phone_event false suốt 10-29,Ngân,2026-12-08,1cd8a9d3deb2
+B,B4,g03-c2,c2,pass,,không còn event phone,Ngân,2026-12-08,1cd8a9d3deb2
+B,B5,g03-c2,c2,pass,,không có overlap,Ngân,2026-12-08,1cd8a9d3deb2
+B,B6,g03-c2,c2,pass,,không còn unknown thiếu lý do,Ngân,2026-12-08,1cd8a9d3deb2
+B,B7,g03-c2,c2,pass,,"guideline dms-lab-v1.1, ZIP after đã check",Ngân,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c2r,lapa,pass,,group_id=1; mắt và lông mày outside + sunglasses,Ngân,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c2r,c2r,pass,,điểm outside nằm ngoài mặt kèm lý do,Ngân,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c2r,c2r,pass,,role=driver,Ngân,2026-12-08,1cd8a9d3deb2
+A,A1,g03-c3,c3,pass,,"check after: enum hợp lệ, 0 error",Ngân,2026-12-08,1cd8a9d3deb2
+A,A2,g03-c3,c3,pass,,không còn EYE_AGGREGATE_MISMATCH,Ngân,2026-12-08,1cd8a9d3deb2
+A,A3,g03-c3,c3,pass,,clip video không đoán qua vùng che,Ngân,2026-12-08,1cd8a9d3deb2
+A,A4,g03-c3,c3,pass,,"RGB tổng hợp, không ghi NIR",Ngân,2026-12-08,1cd8a9d3deb2
+A,A5,g03-c3,472-479,pass,,"partial_event, can_review=true",Ngân,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c3,f00178,pass,,"mattrai occluded, giữ vì tay che",Ngân,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c3,c3,pass,,không có cờ vị trí,Ngân,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c3,c3,pass,,role=driver,Ngân,2026-12-08,1cd8a9d3deb2
+B,B1,g03-c3,472-479,pass,,event dừng ở frame cuối,Ngân,2026-12-08,1cd8a9d3deb2
+B,B2,g03-c3,472-479,pass,,"8 frame chạm biên, giữ pending",Ngân,2026-12-08,1cd8a9d3deb2
+B,B3,g03-c3,479,pass,,true tới frame cuối + partial_event,Ngân,2026-12-08,1cd8a9d3deb2
+B,B4,g03-c3,c3,pass,,không thêm event mới,Ngân,2026-12-08,1cd8a9d3deb2
+B,B5,g03-c3,c3,pass,,không có overlap,Ngân,2026-12-08,1cd8a9d3deb2
+B,B6,g03-c3,472-479,pass,,"partial_event, không tính positive",Ngân,2026-12-08,1cd8a9d3deb2
+B,B7,g03-c3,c3,pass,,"guideline dms-lab-v1.1, ZIP after đã check",Ngân,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c3r,c3r,pass,,không bị cờ group hoặc visibility,Ngân,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c3r,c3r,pass,,moitrong tách khỏi moingoai,Ngân,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c3r,c3r,pass,,role=driver,Ngân,2026-12-08,1cd8a9d3deb2
