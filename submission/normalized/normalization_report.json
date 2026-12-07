@@ -1,0 +1,200 @@
+{
+  "clips": {
+    "g03-c1": {
+      "frames": 480,
+      "observed": 480,
+      "exports": [
+        "Trang_day21-g03-state-g03-c1.zip!annotations.xml"
+      ],
+      "task_id": 39,
+      "segments": [
+        [
+          39,
+          0,
+          479
+        ]
+      ],
+      "driver_id": "drv-g03",
+      "modality": "synthetic_rgb",
+      "scenario_tags": "fatigue"
+    },
+    "g03-c2": {
+      "frames": 480,
+      "observed": 469,
+      "exports": [
+        "Ngan_day21-g03-state-g03-c2.zip!annotations.xml"
+      ],
+      "task_id": 41,
+      "segments": [
+        [
+          36,
+          0,
+          479
+        ]
+      ],
+      "driver_id": "drv-g03",
+      "modality": "simulated_gray",
+      "scenario_tags": "distraction"
+    },
+    "g03-c3": {
+      "frames": 480,
+      "observed": 480,
+      "exports": [
+        "Hanh_day21-g03-state-g03-c3.zip!annotations.xml"
+      ],
+      "task_id": 36,
+      "segments": [
+        [
+          36,
+          0,
+          479
+        ]
+      ],
+      "driver_id": "drv-g03",
+      "modality": "synthetic_rgb",
+      "scenario_tags": "occlusion"
+    }
+  },
+  "image_tasks": [
+    {
+      "source": "Hanh_day21-g03-landmark-g03-c3.zip!annotations.xml",
+      "task_id": 37,
+      "job_id": null,
+      "segments": [
+        [
+          37,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    },
+    {
+      "source": "Ngan_day21-g03-landmark-g03-c2.zip!annotations.xml",
+      "task_id": 42,
+      "job_id": null,
+      "segments": [
+        [
+          37,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    },
+    {
+      "source": "Trang_day21-g03-landmark-g03-c1.zip!annotations.xml",
+      "task_id": 40,
+      "job_id": null,
+      "segments": [
+        [
+          40,
+          0,
+          3
+        ]
+      ],
+      "images": 4
+    }
+  ],
+  "tool": "dms_lab 1.1.0",
+  "guideline_version": "dms-lab-v1.1",
+  "config": "/Users/bewolyfs/Documents/GitHub/K5-Track2-Day21-HoangMinhHai-2A202603275-DMS/config/lab.yaml",
+  "schema_sha256": {
+    "taxonomy": "fc5e00b931a45aa2199c5e158bd8734f415e50337c225bab0ca303db5dc906aa",
+    "skeleton": "2432717682291199c4ccca8267427db2965f23f8a93298f582e71913e861c40f"
+  },
+  "manifest_dir": "/Users/bewolyfs/Documents/GitHub/K5-Track2-Day21-HoangMinhHai-2A202603275-DMS/data/manifests",
+  "manifest_sha256": {
+    "clips.csv": "1cd8a9d3deb2aafb4f824fced733ccd016876136869fb5a1b53158a1823c6c28",
+    "frame_map.csv": "c4fd2407842d6d7a3d9524fc33012fa77d84decbf8a4ca2ccbcc7c3bb8c30181",
+    "assignments.csv": "a3dd80aa6ffbbe0961efff68de326ecd98e9e27c06567884c5aed7f7e953eb13"
+  },
+  "inputs": [
+    {
+      "source": "Hanh_day21-g03-landmark-g03-c3.zip!annotations.xml",
+      "sha256": "496b091f3b929b2a3d1ae1c0c17667e8f6ea69c23bbc035a7803244e2718e5f0",
+      "kind": "images",
+      "task_id": 37,
+      "job_id": null,
+      "task_name": "day21-g03-landmark-g03-c3",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "Hanh_day21-g03-state-g03-c3.zip!annotations.xml",
+      "sha256": "7c1f23e97e53269c228bfdf111f56a140fa3be8ba554692c1fd85e1eea6ea361",
+      "kind": "video",
+      "task_id": 36,
+      "job_id": null,
+      "task_name": "day21-g03-state-g03-c3",
+      "frames": [
+        0,
+        479
+      ]
+    },
+    {
+      "source": "Ngan_day21-g03-landmark-g03-c2.zip!annotations.xml",
+      "sha256": "61791952f6b3b051dda58229b8a595373928e437ae6e915dda3c73782fb38e6f",
+      "kind": "images",
+      "task_id": 42,
+      "job_id": null,
+      "task_name": "day21-g03-landmark-g03-c2",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "Ngan_day21-g03-state-g03-c2.zip!annotations.xml",
+      "sha256": "9581030bd0853bd9dd3505ade8a38d26c5b2250468484263f80e976c65159d66",
+      "kind": "video",
+      "task_id": 41,
+      "job_id": null,
+      "task_name": "day21-g03-state-g03-c2",
+      "frames": [
+        0,
+        479
+      ]
+    },
+    {
+      "source": "Trang_day21-g03-landmark-g03-c1.zip!annotations.xml",
+      "sha256": "6a080ea478ef3e9486956648e8112309ad5c5fc20ad961999a9b5519a6d38295",
+      "kind": "images",
+      "task_id": 40,
+      "job_id": null,
+      "task_name": "day21-g03-landmark-g03-c1",
+      "frames": [
+        0,
+        3
+      ]
+    },
+    {
+      "source": "Trang_day21-g03-state-g03-c1.zip!annotations.xml",
+      "sha256": "e1742931a7c35a2adee91f0cbee8136cca06cff223607bbb015401c5f875b1ab",
+      "kind": "video",
+      "task_id": 39,
+      "job_id": null,
+      "task_name": "day21-g03-state-g03-c1",
+      "frames": [
+        0,
+        479
+      ]
+    }
+  ],
+  "counts": {
+    "states": 1440,
+    "events": 5,
+    "unknown": 5,
+    "landmarks": 600,
+    "faces": 12
+  },
+  "issues": [],
+  "blocked": false,
+  "raw_exports_modified": false,
+  "not_exported": {
+    "clips": [],
+    "images": []
+  }
+}
